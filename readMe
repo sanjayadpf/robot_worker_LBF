@@ -1,0 +1,8 @@
+goto path 
+/robot_worker_ws/src/robot_worker/robot_worker$
+
+
+
+
+source ~/robot_worker_ws/install/setup.bash
+ros2 launch robot_worker robot_worker.launch.py

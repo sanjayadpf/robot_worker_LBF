@@ -1,0 +1,16 @@
+[0.381s] Invoking command in '/home/smartubuntu4/robot_worker_ws/build/robot_worker': PYTHONPATH=/home/smartubuntu4/robot_worker_ws/build/robot_worker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smartubuntu4/robot_worker_ws/build/robot_worker/build --no-deps symlink_data
+[0.526s] running develop
+[0.634s] running egg_info
+[0.634s] writing robot_worker.egg-info/PKG-INFO
+[0.635s] writing dependency_links to robot_worker.egg-info/dependency_links.txt
+[0.635s] writing entry points to robot_worker.egg-info/entry_points.txt
+[0.635s] writing requirements to robot_worker.egg-info/requires.txt
+[0.635s] writing top-level names to robot_worker.egg-info/top_level.txt
+[0.636s] reading manifest file 'robot_worker.egg-info/SOURCES.txt'
+[0.636s] writing manifest file 'robot_worker.egg-info/SOURCES.txt'
+[0.657s] running build_ext
+[0.657s] Creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot-worker.egg-link (link to .)
+[0.658s] 
+[0.658s] Installed /home/smartubuntu4/robot_worker_ws/build/robot_worker
+[0.658s] running symlink_data
+[0.682s] Invoked command in '/home/smartubuntu4/robot_worker_ws/build/robot_worker' returned '0': PYTHONPATH=/home/smartubuntu4/robot_worker_ws/build/robot_worker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smartubuntu4/robot_worker_ws/build/robot_worker/build --no-deps symlink_data

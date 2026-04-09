@@ -1,0 +1,35 @@
+running develop
+Removing /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot-worker.egg-link (link to .)
+running egg_info
+writing ../../build/robot_worker/robot_worker.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_worker/robot_worker.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_worker/robot_worker.egg-info/entry_points.txt
+writing requirements to ../../build/robot_worker/robot_worker.egg-info/requires.txt
+writing top-level names to ../../build/robot_worker/robot_worker.egg-info/top_level.txt
+reading manifest file '../../build/robot_worker/robot_worker.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_worker/robot_worker.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/smartubuntu4/robot_worker_ws/build/robot_worker/build
+creating /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib
+creating /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker
+copying robot_worker/__init__.py -> /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker
+copying robot_worker/start_isaac_and_load_robot.py -> /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker
+copying robot_worker/start_isaac_and_load_robot2.py -> /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker
+running install
+running install_lib
+creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker
+copying /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker/__init__.py -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker
+copying /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker/start_isaac_and_load_robot.py -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker
+copying /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker/start_isaac_and_load_robot2.py -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker
+byte-compiling /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker/start_isaac_and_load_robot.py to start_isaac_and_load_robot.cpython-310.pyc
+byte-compiling /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker/start_isaac_and_load_robot2.py to start_isaac_and_load_robot2.cpython-310.pyc
+running install_data
+copying resource/robot_worker -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/ament_index/resource_index/packages
+copying package.xml -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/robot_worker
+copying launch/robot_worker.launch.py -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/robot_worker/launch
+running install_egg_info
+Copying ../../build/robot_worker/robot_worker.egg-info to /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker-0.0.1-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/smartubuntu4/robot_worker_ws/build/robot_worker/install.log'

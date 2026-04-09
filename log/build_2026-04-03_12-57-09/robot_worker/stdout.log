@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing robot_worker.egg-info/PKG-INFO
+writing dependency_links to robot_worker.egg-info/dependency_links.txt
+writing entry points to robot_worker.egg-info/entry_points.txt
+writing requirements to robot_worker.egg-info/requires.txt
+writing top-level names to robot_worker.egg-info/top_level.txt
+reading manifest file 'robot_worker.egg-info/SOURCES.txt'
+writing manifest file 'robot_worker.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot-worker.egg-link (link to .)
+
+Installed /home/smartubuntu4/robot_worker_ws/build/robot_worker
+running symlink_data
+creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/ament_index
+creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/ament_index/resource_index
+creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/ament_index/resource_index/packages
+symbolically linking /home/smartubuntu4/robot_worker_ws/build/robot_worker/resource/robot_worker -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/ament_index/resource_index/packages
+symbolically linking /home/smartubuntu4/robot_worker_ws/build/robot_worker/package.xml -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/robot_worker
+creating /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/robot_worker/launch
+symbolically linking /home/smartubuntu4/robot_worker_ws/build/robot_worker/launch/robot_worker.launch.py -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/share/robot_worker/launch

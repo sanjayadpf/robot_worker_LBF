@@ -1,0 +1,23 @@
+[0.403s] Invoking command in '/home/smartubuntu4/robot_worker_ws/src/robot_worker': PYTHONPATH=/home/smartubuntu4/robot_worker_ws/build/robot_worker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_worker build --build-base /home/smartubuntu4/robot_worker_ws/build/robot_worker/build install --record /home/smartubuntu4/robot_worker_ws/build/robot_worker/install.log --single-version-externally-managed install_data
+[0.547s] running egg_info
+[0.547s] writing ../../build/robot_worker/robot_worker.egg-info/PKG-INFO
+[0.547s] writing dependency_links to ../../build/robot_worker/robot_worker.egg-info/dependency_links.txt
+[0.547s] writing entry points to ../../build/robot_worker/robot_worker.egg-info/entry_points.txt
+[0.548s] writing requirements to ../../build/robot_worker/robot_worker.egg-info/requires.txt
+[0.548s] writing top-level names to ../../build/robot_worker/robot_worker.egg-info/top_level.txt
+[0.549s] reading manifest file '../../build/robot_worker/robot_worker.egg-info/SOURCES.txt'
+[0.549s] writing manifest file '../../build/robot_worker/robot_worker.egg-info/SOURCES.txt'
+[0.549s] running build
+[0.549s] running build_py
+[0.549s] copying robot_worker/start_isaac_and_load_LBF.py -> /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker
+[0.549s] running install
+[0.550s] running install_lib
+[0.550s] copying /home/smartubuntu4/robot_worker_ws/build/robot_worker/build/lib/robot_worker/start_isaac_and_load_LBF.py -> /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker
+[0.551s] byte-compiling /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker/start_isaac_and_load_LBF.py to start_isaac_and_load_LBF.cpython-310.pyc
+[0.552s] running install_data
+[0.552s] running install_egg_info
+[0.553s] removing '/home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker-0.0.1-py3.10.egg-info' (and everything under it)
+[0.553s] Copying ../../build/robot_worker/robot_worker.egg-info to /home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages/robot_worker-0.0.1-py3.10.egg-info
+[0.553s] running install_scripts
+[0.564s] writing list of installed files to '/home/smartubuntu4/robot_worker_ws/build/robot_worker/install.log'
+[0.581s] Invoked command in '/home/smartubuntu4/robot_worker_ws/src/robot_worker' returned '0': PYTHONPATH=/home/smartubuntu4/robot_worker_ws/build/robot_worker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smartubuntu4/robot_worker_ws/install/robot_worker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_worker build --build-base /home/smartubuntu4/robot_worker_ws/build/robot_worker/build install --record /home/smartubuntu4/robot_worker_ws/build/robot_worker/install.log --single-version-externally-managed install_data
